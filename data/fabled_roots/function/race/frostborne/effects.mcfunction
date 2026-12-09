@@ -1,8 +1,8 @@
 team join fabled_roots.frostborne
 
 execute if entity @e[type=player,tag=fabled_roots.frostborne,distance=1..24] run effect give @s minecraft:regeneration 5 0 true
-execute if biome ~ ~ ~ #minecraft:spawns_snow_foxes run effect give @s minecraft:strength 2 0 true
-execute if biome ~ ~ ~ #minecraft:spawns_snow_foxes run effect give @s minecraft:luck 2 0 true
+execute if biome ~ ~ ~ #fabled_roots:snowy run effect give @s minecraft:strength 2 0 true
+execute if biome ~ ~ ~ #fabled_roots:snowy run effect give @s minecraft:luck 2 0 true
 
 execute if score @s fabled_roots.dialog_trigger.ability matches 4 run return fail
 

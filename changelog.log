@@ -1,6 +1,9 @@
-# Minecraft Version(s): 26.3
+# Minecraft Version(s): 26.4
 ## Changes:
-- Added admin tag "fabled_roots.paused" which when applied stops race/class effects from being applied
-
+- Updated to Minecraft 26.4
+- Frostborne now also get their Strength and Luck effects in Ice Caves, Deep Frozen Oceans and snowy Terralith biomes
+- Race and class effects that work on hostile mobs now also recognize the Frostbite
 
 ## Fixes:
+- Bard class not being removed when removing or resetting a player's class
+- Shepherd Hat showing missing texture particles
